@@ -1,0 +1,1 @@
+Tato stránka dokumentuje vývoj aplikace na převod dat slovníku Wordnet ze dvou různých formátů do jednotného XML formátu v rámci předmětu PB138: Moderní značkovací jazyky a jejich aplikace na Faku 
