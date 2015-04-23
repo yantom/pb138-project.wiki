@@ -8,11 +8,9 @@ Tato stránka dokumentuje vývoj aplikace na převod dat slovníku Wordnet ze dv
 
 ### Popis aplikace
 
-Aplikace bude po svém vytvoření pracovat následovně:
-
-1. načte od uživatele soubor se vstupními daty a formát vstupních dat (slovenská, litevská nebo arabská verze)
-
-2. vygeneruje výstupní data ve formátu DEBVisDic XML
+Aplikace bude po svém vytvoření pracovat následovně:  
+   1. načte od uživatele soubor se vstupními daty a formát vstupních dat (slovenská, litevská nebo arabská verze)  
+   2. vygeneruje výstupní data ve formátu DEBVisDic XML
 
 ### Rozdělení práce
 
