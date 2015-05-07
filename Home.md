@@ -12,7 +12,7 @@ Aplikace bude po svém vytvoření pracovat následovně:
    1. načte od uživatele soubor se vstupními daty a formát vstupních dat (slovenská, litevská nebo arabská verze)  
    2. vygeneruje výstupní data ve formátu DEBVisDic XML  
 
-[Podrobný popis zde](https://github.com/yantom/pb138-project/wiki/Popis-pr%C3%A1ce-aplikace)
+[Podrobný popis zde](https://github.com/yantom/pb138-project/wiki/Popis-aplikace)
 ### Rozdělení práce
 
 **Ondřej Bulla** má na starosti arabskou část aplikace: 
