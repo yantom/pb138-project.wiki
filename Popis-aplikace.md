@@ -7,4 +7,5 @@ Nejprve proběhne validace vstupního XML dokumentu, pomocí XSD šablony. Pokud
 
 ### litevská a slovenská větev programu
 Z vstupního souboru budou načítávány data po řádcích. Jednotlivé řádky budou prohnány regulárním výrazem, který bude vhodně sestaven podle formátu [slovenského](http://korpus.sk/WordNet.html) resp. [litevského](http://korpus.sk/ltskwn.html) wordnetu. Z vytažených dat bude rovnou konstruován XML blok v DEBVisDic formátu, který bude posléze zapsán do výstupního souboru.
+
 V paměti zůstene uložená pouze mapa, jejíž klíčem bude slovo a hodnotou číslo, které určuje, kolikrát se již dané slovo objevilo ve wordnetu. Při parsování pro každé slovo aktualizuju mapu. Inkrementovanou hodnotu poté použiju jako atribut 'sense' v XML tagu příslušnému danému slovu v daném synsetu.
