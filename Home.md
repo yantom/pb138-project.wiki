@@ -4,7 +4,7 @@ Tato stránka dokumentuje vývoj aplikace na převod dat slovníku Wordnet ze dv
 
 ### Vývojáři
 * Ondřej Bulla (učo: 422296)
-* Jan Tomášek (učo: 422677)
+* Jan Tomášek (učo: 422677) [Závěrečná zpráva](https://github.com/yantom/pb138-project/blob/master/tomasek_zaverecna_zprava.pdf)
 
 ### Popis aplikace
 
