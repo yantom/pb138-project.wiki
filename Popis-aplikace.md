@@ -6,5 +6,4 @@ Komunikace s aplikací bude probíhat přes jednoduchý GUI formulář. Uživate
 Nejprve proběhne validace vstupního XML dokumentu, pomocí XSD šablony. Pokud je vstupní soubor validní, tak jej převedu pomocí XQuery tranformace na odpovídající soubor ve formátu DEBVisDic.
 
 ### litevská a slovenská větev programu
-Z vstupního souboru budou načítávány data po řádcích. Jednotlivé řádky budou zkontrolovány regulárním výrazem, který bude vhodně sestaven podle formátu [slovenského](http://korpus.sk/WordNet.html) resp. [litevského](http://korpus.sk/ltskwn.html) wordnetu. Ze získaných dat bude rovnou konstruován XML blok v DEBVisDic formátu, který bude posléze zapsán do výstupního souboru.  
-V paměti zůstene uložená pouze mapa, jejíž klíčem bude slovo a hodnotou číslo, které určuje, kolikrát se již dané slovo objevilo ve wordnetu. Při parsování pro každé slovo aktualizuju mapu. Inkrementovanou hodnotu poté použiju jako hodnotu atributu 'sense' v XML tagu příslušícímu danému slovu v daném synsetu.
+Ze vstupního souboru budou načítávány data po řádcích. Jednotlivé řádky budou zkontrolovány regulárním výrazem, který bude vhodně sestaven podle formátu [slovenského](http://korpus.sk/WordNet.html) resp. [litevského](http://korpus.sk/ltskwn.html) wordnetu. Po skončení čtení bude ze získaných dat konstruován XML soubor v DEBVisDic formátu, který bude zapsán do výstupního souboru.
