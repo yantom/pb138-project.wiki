@@ -8,7 +8,7 @@ Tato stránka dokumentuje vývoj aplikace na převod dat slovníku Wordnet ze dv
 
 ### Binární distribuce
 
-Binární distribuce programu je celá obsažena [zde](https://github.com/yantom/pb138-project/tree/master/binary_distribution). Program se spouští souborem WordnetConvert.jar. Pro funkčnost arabské části programu je třeba mít ve složce i soubory arabicWordnet.xsd, awnToDebvisdic.xq, saxon9he.jar.
+Binární distribuce programu je ke stažení [zde](https://github.com/yantom/pb138-project/tree/master/binary_distribution). Program se spouští souborem WordnetConvert.jar. Pro funkčnost arabské části programu je třeba mít ve složce i soubory arabicWordnet.xsd, awnToDebvisdic.xq, saxon9he.jar.
 
 ### Popis aplikace
 
