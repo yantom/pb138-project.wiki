@@ -3,8 +3,8 @@
 Tato stránka dokumentuje vývoj aplikace na převod dat slovníku Wordnet ze dvou různých formátů do jednotného XML formátu v rámci předmětu PB138: Moderní značkovací jazyky a jejich aplikace na Fakultě informatiky Masarykovy univerzity v Brně.
 
 ### Vývojáři
-* Ondřej Bulla (učo: 422296) [Závěrečná zpráva](https://github.com/yantom/pb138-project/blob/master/bulla_zaverecna_zprava.pdf)
-* Jan Tomášek (učo: 422677) [Závěrečná zpráva](https://github.com/yantom/pb138-project/blob/master/tomasek_zaverecna_zprava.pdf)
+* Ondřej Bulla (učo: 422296) [Závěrečná zpráva](https://github.com/yantom/pb138-project/blob/master/documents/bulla_zaverecna_zprava.pdf)
+* Jan Tomášek (učo: 422677) [Závěrečná zpráva](https://github.com/yantom/pb138-project/blob/master/documents/tomasek_zaverecna_zprava.pdf)
 
 ### Popis aplikace
 
