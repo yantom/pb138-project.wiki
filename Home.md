@@ -6,6 +6,10 @@ Tato stránka dokumentuje vývoj aplikace na převod dat slovníku Wordnet ze dv
 * Ondřej Bulla (učo: 422296) [Závěrečná zpráva](https://github.com/yantom/pb138-project/blob/master/documents/bulla_zaverecna_zprava.pdf)
 * Jan Tomášek (učo: 422677) [Závěrečná zpráva](https://github.com/yantom/pb138-project/blob/master/documents/tomasek_zaverecna_zprava.pdf)
 
+### Binární distribuce
+
+Binární distribuce programu je celá obsažena [zde](https://github.com/yantom/pb138-project/tree/master/binary_distribution). Program se spouští souborem WordnetConvert.jar. Pro funkčnost arabské části programu je třeba mít ve složce i soubory arabicWordnet.xsd, awnToDebvisdic.xq, saxon9he.jar.
+
 ### Popis aplikace
 
 Aplikace bude po svém vytvoření pracovat následovně:  
