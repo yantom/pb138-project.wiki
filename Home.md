@@ -19,7 +19,7 @@ Aplikace bude po svém vytvoření pracovat následovně:
 * nastudovat si formát ukládání dat v arabském Wordnetu
 * vytvořit XSD schema arabského Wordnetu, pomocí kterého bude aplikace poznávat, zda jsou vstupní soubory, přijaté od uživatele validní
 * nastudovat si formát DEBVisDic XML
-* napsat XSL Transformaci, pomocí které se budou převádět data z formátu vstupního souboru na formát DEBVisDic XML
+* napsat XQuery Transformaci, pomocí které se budou převádět data z formátu vstupního souboru na formát DEBVisDic XML
 
 **Jan Tomášek** má na starosti slovensko-litevskou část aplikace:
 * nastudovat si formát ukládání dat ve slovenském a v litevském Wordnetu
